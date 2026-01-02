@@ -1,142 +1,200 @@
+/* ======================================================
+   GLOBAL RESET & BASE STYLES
+   ====================================================== */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-html {
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
-    background: #fff;
-    color: #222;
+  color: #222;
+  background: #fff;
+
+  /* Prevent fixed navbar overlap */
+  padding-top: 70px;
 }
 
-/* Navbar */
+/* ======================================================
+   NAVBAR
+   ====================================================== */
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 30px;
-    border-bottom: 1px solid #eee;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  z-index: 100;
+  border-bottom: 1px solid #eee;
 }
 
 .logo {
-    font-size: 22px;
-    letter-spacing: 3px;
-    font-weight: bold;
+  font-weight: bold;
+  letter-spacing: 3px;
 }
 
 .navbar a {
-    margin-left: 15px;
-    text-decoration: none;
-    color: #222;
-    font-size: 14px;
+  margin-left: 25px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
 }
 
-/* Hero */
+/* ======================================================
+   HERO SECTION
+   ====================================================== */
 .hero {
-    height: 80vh;
-    background:
-        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
-        url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85");
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .hero-text {
-    color: #fff;
-    text-align: center;
+  text-align: center;
+  color: #ffffff;
 }
 
 .hero-text h1 {
-    font-size: 36px;
+  font-size: 48px;
 }
 
-.hero-text p {
-    font-size: 14px;
-    margin: 6px 0;
+/* ======================================================
+   CENTER TEXT SECTION
+   ====================================================== */
+.center-text {
+  padding: 90px 20%;
+  text-align: center;
 }
 
-.btn {
-    display: inline-block;
-    margin-top: 8px;
-    padding: 8px 20px;
-    background: #caa96b;
-    color: #fff;
-    text-decoration: none;
-    font-size: 14px;
+.center-text h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
 }
 
-/* Sections */
-section {
-    padding: 20px;
-    text-align: center;
+.center-text p {
+  color: #666;
+  line-height: 1.6;
 }
 
-section h2 {
-    font-size: 24px;
+/* ======================================================
+   THREE IMAGE GRID
+   ====================================================== */
+.three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 60px;
+  text-align: center;
+
+  /* Space after this section */
+  margin-bottom: 120px;
 }
 
-/* Middle Section */
-.middle p {
-    font-size: 14px;
-    color: #555;
+.three-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
 }
 
-.features {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 8px;
-    font-size: 14px;
+.three-grid h3 {
+  margin-top: 15px;
+  font-size: 14px;
+  letter-spacing: 2px;
 }
 
-/* Gallery */
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    margin-top: 10px;
+/* ======================================================
+   FULL WIDTH IMAGE SECTIONS
+   (A Touch of Green, Mansion, etc.)
+   ====================================================== */
+.full-image {
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  color: #ffffff;
+
+  /* 🔥 MAIN SPACING CONTROL */
+  margin-bottom: 120px;
 }
 
-.item {
-    position: relative;
+.full-image h2 {
+  font-size: 42px;
+  margin-bottom: 8px;
 }
 
-.item img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
+.full-image span {
+  font-size: 13px;
+  letter-spacing: 2px;
 }
 
-.item span {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: rgba(0,0,0,0.6);
-    color: #fff;
-    font-size: 13px;
-    padding: 5px;
+/* ======================================================
+   TEXT + IMAGE SECTION
+   ====================================================== */
+.text-image {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+  padding: 80px;
+
+  /* Space before next section */
+  margin-bottom: 120px;
 }
 
-/* Contact */
-.contact p {
-    font-size: 14px;
-    line-height: 1.5;
+.text-image img {
+  width: 100%;
 }
 
-/* Footer */
+.text-image h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.text-image p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ======================================================
+   TWO IMAGE STRIP
+   ====================================================== */
+.two-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  /* 🔥 SPACE BETWEEN IMAGE STRIP AND NEXT FULL IMAGE */
+  margin-bottom: 120px;
+}
+
+.two-images img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+/* ======================================================
+   FOOTER
+   ====================================================== */
 footer {
-    background: #111;
-    color: #aaa;
-    font-size: 12px;
-    text-align: center;
-    padding: 10px;
+  padding: 20px;
+  text-align: center;
+  background: #111;
+  color: #aaa;
+  font-size: 13px;
 }
